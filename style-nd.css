@@ -69,6 +69,15 @@ h1,h2,h3,h4,.display,.sh h2,.work h3,.step h4,.themes h3{color:var(--ink)}
 :root[data-theme="dark"] .btn.primary{background:var(--nd-gold);color:#0c2340;border-color:var(--nd-gold)}
 :root[data-theme="dark"] .btn.primary:hover{background:#fff;border-color:#fff}
 :root[data-theme="dark"] .btn{border-color:#fff;color:#fff}
+/* same look when the system is dark and no theme was picked (was white text on a white button) */
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .btn.primary{background:var(--nd-gold);color:#0c2340;border-color:var(--nd-gold)}
+  :root:not([data-theme="light"]) .btn.primary:hover{background:#fff;border-color:#fff;color:#0c2340}
+  :root:not([data-theme="light"]) .btn{border-color:#fff;color:#fff}
+}
+/* current-work button in the hero */
+.btn.now-btn{border-color:var(--nd-gold);color:inherit}
+.btn.now-btn b{color:var(--nd-gold);font-weight:700;margin-right:.15rem}
 .award{color:#0c2340;background:#f8f4ec;border:1px solid #ddc278;font-weight:600}
 :root[data-theme="dark"] .award{color:#fff;background:transparent;border-color:var(--nd-gold)}
 .portrait img{border-radius:var(--r);box-shadow:none;outline:1px solid var(--rule)}
