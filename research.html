@@ -15,6 +15,7 @@
 .proj-media-strip.c3{grid-template-columns:1fr 1fr 1fr}
 .proj-media-strip img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-right:1px solid #1a1a1a}
 .proj-media-strip img:last-child{border-right:none}
+.proj-media-strip > a{display:block;min-width:0}
 .proj-media-strip .yt{position:relative;cursor:pointer}
 .proj-media-strip .yt img{display:block}
 .proj-media-strip .yt .pb{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;background:rgba(255,255,255,.9);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.3)}
@@ -83,6 +84,27 @@
 
 <div class="section">
   <div class="section-label">Projects</div>
+
+  <!-- Robot Hands in Comparison (survey website) -->
+  <div class="proj-card">
+    <div class="proj-media-strip c3">
+      <a href="https://sheerazathar.github.io/hand-atlas-catalogue/#/taxonomy" target="_blank"><img src="https://sheerazathar.github.io/hand-atlas-catalogue/survey/img/types_13.jpg" loading="lazy" alt="A robot hand model in a precision grasp (simulation)"></a>
+      <a href="https://sheerazathar.github.io/hand-atlas-catalogue/#/tasks" target="_blank"><img src="https://sheerazathar.github.io/hand-atlas-catalogue/survey/img/task_screw_inserted.jpg" loading="lazy" alt="A robot hand inserting a machine screw (simulation)"></a>
+      <a href="https://sheerazathar.github.io/hand-atlas-catalogue/#/tasks" target="_blank"><img src="https://sheerazathar.github.io/hand-atlas-catalogue/survey/img/task_carry_ball.jpg" loading="lazy" alt="A robot hand carrying a ball (simulation)"></a>
+    </div>
+    <div class="proj-captions c3"><span>Grasp taxonomy</span><span>Tool use</span><span>Carrying</span></div>
+    <div class="proj-body">
+      <div class="proj-venue">Survey in preparation · 2026 · Notre Dame PAIR</div>
+      <div class="proj-title">Robot Hands in Comparison: Mechanism, Sensing, Tasks</div>
+      <div class="proj-authors"><strong>Sheeraz Athar</strong>, Nikolaus Correll</div>
+      <div class="proj-desc">A survey that classifies robot hands by grasp taxonomy, mechanism and sensing. The companion website groups 40 hand models by how they are built and what they sense, shows what each group can and cannot do in simulation, and links a sourced catalogue of 122 dexterous hands.</div>
+      <div class="proj-tags"><span class="ptag blue">Dexterous Hands</span><span class="ptag blue">Grasp Taxonomy</span><span class="ptag blue">Simulation</span><span class="ptag gold">Work in progress</span></div>
+      <div class="proj-links">
+        <a class="plink solid" href="https://sheerazathar.github.io/hand-atlas-catalogue/" target="_blank">Website</a>
+        <a class="plink out" href="https://sheerazathar.github.io/hand-atlas-catalogue/catalogue.html" target="_blank">Hand catalogue</a>
+      </div>
+    </div>
+  </div>
 
   <!-- FibTac -->
   <div class="proj-card">
